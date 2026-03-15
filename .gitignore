@@ -1,0 +1,132 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.github
+
+# ========================
+# Virtual Environments
+# ========================
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# ========================
+# Jupyter Notebooks
+# ========================
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# ========================
+# OS Generated
+# ========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ========================
+# ML Models (large binary files)
+# ========================
+*.pth
+*.onnx
+*.onnx.data
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.bin
+skin_type_models/
+skin_type_models.zip
+
+# ========================
+# Datasets (large files)
+# ========================
+skin-type-dataset/
+prepared_dataset/oversampled_duplicate/
+prepared_dataset/undersampled/
+prepared_dataset/split_dataset/
+
+# ========================
+# Generated Results / Outputs
+# ========================
+shap_results/
+*.png
+*.jpg
+*.jpeg
+
+# ========================
+# Logs and Temporary Files
+# ========================
+*.log
+*.tmp
+*.temp
+logs/
+temp/
+tmp/
+
+# ========================
+# Testing / Coverage
+# ========================
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# ========================
+# Distribution / Packaging
+# ========================
+*.manifest
+*.spec
+
+# ========================
+# MyPy / Type Checking
+# ========================
+.mypy_cache/
+.dmypy.json
+dmypy.json
